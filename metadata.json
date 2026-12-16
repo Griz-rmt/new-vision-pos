@@ -1,0 +1,6 @@
+{
+  "name": "LensaKasir",
+  "description": "Aplikasi kasir pintar berbasis deteksi kamera untuk model YOLO .pt lokal dengan manajemen produk dan riwayat transaksi.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
